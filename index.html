@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmileCraft Dental | Family &amp; Kids Dentist in California</title>
+  <meta name="description" content="Gentle, modern dental care for the whole family in California. Book your appointment online today — most major insurance plans accepted." />
+
+  <!-- OGP -->
+  <meta property="og:title" content="SmileCraft Dental | Family & Kids Dentist in California" />
+  <meta property="og:description" content="Gentle, modern dental care for the whole family in California. Book your appointment online today." />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%2338B6E8'/%3E%3Ctext x='16' y='21' font-family='Poppins,sans-serif' font-weight='700' font-size='13' fill='white' text-anchor='middle'%3ESC%3C/text%3E%3C/svg%3E" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "SmileCraft Dental",
+    "image": "assets/hero-family.jpg",
+    "telephone": "+1-310-555-0192",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Ocean Breeze Ave",
+      "addressLocality": "Santa Monica",
+      "addressRegion": "CA",
+      "postalCode": "90401",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "14:00" }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "150"
+    }
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind (CDN版。本番運用時はビルド版への切り替えを推奨) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#38B6E8',
+            'primary-dark': '#146C8E',
+            'primary-light': '#EAF6FC',
+            accent: '#C2410C',
+            'accent-dark': '#9A3412',
+            'gray-soft': '#F5F7FA',
+            'text-body': '#4B5563',
+          },
+          fontFamily: {
+            heading: ['Poppins', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="font-body text-text-body antialiased bg-white">
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-2 font-heading font-700 text-xl text-primary-dark">
+          <span class="w-10 h-10 rounded-full bg-primary-light flex items-center justify-center text-primary-dark font-heading font-700">SC</span>
+          <span>SmileCraft <span class="text-accent">Dental</span></span>
+        </a>
+
+        <!-- Desktop nav -->
+        <nav class="hidden md:flex items-center gap-8 font-heading text-sm font-600" aria-label="Primary">
+          <a href="services.html" class="hover:text-primary-dark transition-colors">Services</a>
+          <a href="doctors.html" class="hover:text-primary-dark transition-colors">Meet Our Doctors</a>
+          <a href="insurance.html" class="hover:text-primary-dark transition-colors">Insurance</a>
+          <a href="testimonials.html" class="hover:text-primary-dark transition-colors">Testimonials</a>
+          <a href="contact.html" class="hover:text-primary-dark transition-colors">Contact</a>
+        </nav>
+
+        <!-- Desktop CTA -->
+        <div class="hidden md:flex items-center gap-4">
+          <a href="tel:+13105550192" class="flex items-center gap-2 text-sm font-600 text-primary-dark hover:text-primary transition-colors">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 6.75c0 8.284 6.716 15 15 15h1.5a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" /></svg>
+            (310) 555-0192
+          </a>
+          <a href="#appointment-form" class="btn-cta">Book Now</a>
+        </div>
+
+        <!-- Mobile menu button -->
+        <button id="menu-toggle" class="md:hidden p-2 -mr-2" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <svg id="icon-menu" class="w-7 h-7 text-primary-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5" /></svg>
+          <svg id="icon-close" class="w-7 h-7 text-primary-dark hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18L18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <nav id="mobile-menu" class="md:hidden hidden border-t border-gray-100 bg-white" aria-label="Mobile">
+      <div class="px-4 py-4 flex flex-col gap-4 font-heading font-600 text-sm">
+        <a href="services.html" class="mobile-link">Services</a>
+        <a href="doctors.html" class="mobile-link">Meet Our Doctors</a>
+        <a href="insurance.html" class="mobile-link">Insurance</a>
+        <a href="testimonials.html" class="mobile-link">Testimonials</a>
+        <a href="contact.html" class="mobile-link">Contact</a>
+        <a href="tel:+13105550192" class="mobile-link text-primary-dark">Call (310) 555-0192</a>
+        <a href="#appointment-form" class="btn-cta text-center">Book Now</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ============ HERO ============ -->
+    <section class="bg-primary-light">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 grid lg:grid-cols-2 gap-12 items-center">
+        <div class="reveal">
+          <h1 class="font-heading font-700 text-4xl lg:text-5xl leading-tight text-gray-900">
+            Dental Care Your Whole Family Will Smile About
+          </h1>
+          <p class="mt-6 text-lg text-text-body max-w-md">
+            Friendly, modern dentistry for families, professionals, and kids — all under one roof in Santa Monica, California.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href="#appointment-form" class="btn-cta">Book Your Appointment</a>
+            <a href="tel:+13105550192" class="btn-outline">Call (310) 555-0192</a>
+          </div>
+        </div>
+        <div class="reveal">
+          <img
+            src="assets/hero-family.jpg"
+            alt="A family smiling together in the SmileCraft Dental waiting room"
+            width="1440" height="960"
+            loading="eager"
+            fetchpriority="high"
+            class="rounded-3xl w-full h-auto shadow-lg"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRUST BAR ============ -->
+    <section class="border-y border-gray-100 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 grid grid-cols-1 sm:grid-cols-3 gap-6 text-center">
+        <div class="flex items-center justify-center gap-2 reveal">
+          <span aria-hidden="true">⭐⭐⭐⭐⭐</span>
+          <span class="font-600 text-sm">4.8/5 average patient rating</span>
+        </div>
+        <div class="flex items-center justify-center gap-2 reveal">
+          <svg class="w-5 h-5 text-primary-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-.834-.088-1.649-.256-2.436z" /></svg>
+          <span class="font-600 text-sm">Most major insurance accepted</span>
+        </div>
+        <div class="flex items-center justify-center gap-2 reveal">
+          <svg class="w-5 h-5 text-primary-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+          <span class="font-600 text-sm">Open 6 days a week</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EMPATHY ============ -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+      <div class="max-w-2xl mx-auto text-center reveal">
+        <h2 class="font-heading font-600 text-3xl lg:text-4xl text-gray-900">
+          Finding Dental Care Your Whole Family Actually Likes Shouldn't Be Hard
+        </h2>
+        <ul class="mt-8 space-y-4 text-left inline-block">
+          <li class="flex gap-3"><span class="text-accent" aria-hidden="true">•</span>Busy schedules make it hard to find time for the dentist.</li>
+          <li class="flex gap-3"><span class="text-accent" aria-hidden="true">•</span>Kids get anxious about visits — and honestly, so do a lot of parents.</li>
+          <li class="flex gap-3"><span class="text-accent" aria-hidden="true">•</span>Insurance and pricing can feel confusing.</li>
+        </ul>
+        <p class="mt-8 font-600">We get it. That's why SmileCraft Dental was built around your family's real life.</p>
+      </div>
+    </section>
+
+    <!-- ============ USP / SOLUTION ============ -->
+    <section class="bg-gray-soft py-16 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="font-heading font-600 text-3xl lg:text-4xl text-gray-900 text-center reveal">Modern Care, Made Comfortable</h2>
+        <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+          <div class="card reveal">
+            <div class="icon-badge">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 018.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0112.75 0zM15.75 8.25a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM3.75 15.75c0-1.83 1.373-3.336 3.155-3.499a4.483 4.483 0 001.345-.017" /></svg>
+            </div>
+            <h3 class="font-heading font-600 text-lg mt-4">One Practice for Every Age</h3>
+            <p class="mt-2 text-sm">From your child's first checkup to your own routine cleaning, our team cares for your whole family in one welcoming place.</p>
+          </div>
+
+          <div class="card reveal">
+            <div class="icon-badge">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733C11.285 4.876 9.623 3.75 7.688 3.75 5.099 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" /></svg>
+            </div>
+            <h3 class="font-heading font-600 text-lg mt-4">Comfort-Focused Dentistry</h3>
+            <p class="mt-2 text-sm">We use modern, gentle techniques designed to keep visits calm and comfortable — for nervous kids and adults alike.</p>
+          </div>
+
+          <div class="card reveal">
+            <div class="icon-badge">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-.834-.088-1.649-.256-2.436z" /></svg>
+            </div>
+            <h3 class="font-heading font-600 text-lg mt-4">Clear Coverage, No Surprises</h3>
+            <p class="mt-2 text-sm">We accept most major insurance plans and walk you through your coverage before you book.</p>
+          </div>
+
+          <div class="card reveal">
+            <div class="icon-badge">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.75 3v2.25M17.25 3v2.25M3.75 8.25h16.5M4.5 6h15A1.5 1.5 0 0121 7.5v12A1.5 1.5 0 0119.5 21h-15A1.5 1.5 0 013 19.5v-12A1.5 1.5 0 014.5 6z" /></svg>
+            </div>
+            <h3 class="font-heading font-600 text-lg mt-4">Book in Minutes</h3>
+            <p class="mt-2 text-sm">Skip the phone tag. Request your appointment online, any time of day.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section id="services" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 scroll-mt-20">
+      <div class="text-center max-w-2xl mx-auto reveal">
+        <h2 class="font-heading font-600 text-3xl lg:text-4xl text-gray-900">Our Services</h2>
+        <p class="mt-4">From routine cleanings to gentle care for little ones, SmileCraft offers the full range of family dental care.</p>
+      </div>
+      <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="card reveal">
+          <h3 class="font-heading font-600 text-lg">General Dentistry</h3>
+          <p class="mt-2 text-sm">Checkups, cleanings, and preventive care for the whole family.</p>
+        </div>
+        <div class="card reveal">
+          <h3 class="font-heading font-600 text-lg">Pediatric Dentistry</h3>
+          <p class="mt-2 text-sm">A gentle, kid-friendly approach to your child's dental health.</p>
+        </div>
+        <div class="card reveal">
+          <h3 class="font-heading font-600 text-lg">Cosmetic Dentistry</h3>
+          <p class="mt-2 text-sm">Whitening and smile treatments that fit your life.</p>
+        </div>
+        <div class="card reveal">
+          <h3 class="font-heading font-600 text-lg">Emergency Dental Care</h3>
+          <p class="mt-2 text-sm">Fast, caring support when you need it most.</p>
+        </div>
+      </div>
+      <div class="mt-10 text-center reveal">
+        <a href="services.html" class="btn-outline">See All Services</a>
+      </div>
+    </section>
+
+    <!-- ============ DOCTORS ============ -->
+    <section id="doctors" class="bg-gray-soft py-16 lg:py-24 scroll-mt-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto reveal">
+          <h2 class="font-heading font-600 text-3xl lg:text-4xl text-gray-900">Meet Our Doctors</h2>
+          <p class="mt-4">Our caring team is here to make every visit feel welcoming — for kids and adults alike.</p>
+        </div>
+        <div class="mt-12 grid sm:grid-cols-3 gap-6">
+
+          <div class="card text-center reveal">
+            <img src="assets/dr-carter.jpg" alt="Portrait of Dr. Emily Carter" width="500" height="500" loading="lazy" class="rounded-full w-28 h-28 mx-auto object-cover" />
+            <h3 class="font-heading font-600 text-lg mt-4">Dr. Emily Carter</h3>
+            <p class="text-sm text-primary-dark font-600">Lead Dentist, General &amp; Family Dentistry</p>
+            <p class="mt-2 text-sm">"I love helping families feel at home the moment they walk in."</p>
+          </div>
+
+          <div class="card text-center reveal">
+            <img src="assets/dr-nguyen.jpg" alt="Portrait of Dr. Michael Nguyen" width="500" height="500" loading="lazy" class="rounded-full w-28 h-28 mx-auto object-cover" />
+            <h3 class="font-heading font-600 text-lg mt-4">Dr. Michael Nguyen</h3>
+            <p class="text-sm text-primary-dark font-600">Pediatric Dentistry</p>
+            <p class="mt-2 text-sm">"Making a child's first dental visit a positive one is my favorite part of the job."</p>
+          </div>
+
+          <div class="card text-center reveal">
+            <img src="assets/dr-kim.jpg" alt="Portrait of Dr. Sarah Kim" width="500" height="500" loading="lazy" class="rounded-full w-28 h-28 mx-auto object-cover" />
+            <h3 class="font-heading font-600 text-lg mt-4">Dr. Sarah Kim</h3>
+            <p class="text-sm text-primary-dark font-600">Cosmetic Dentistry</p>
+            <p class="mt-2 text-sm">"A confident smile can change how you feel about your whole day."</p>
+          </div>
+
+        </div>
+        <div class="mt-10 text-center reveal">
+          <a href="doctors.html" class="btn-outline">Meet the Team</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section id="testimonials" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 scroll-mt-20">
+      <div class="text-center max-w-2xl mx-auto reveal">
+        <h2 class="font-heading font-600 text-3xl lg:text-4xl text-gray-900">What Our Patients Say</h2>
+      </div>
+      <div class="mt-12 grid sm:grid-cols-3 gap-6">
+        <blockquote class="card reveal">
+          <p class="text-accent"><span aria-hidden="true">★★★★★</span><span class="sr-only">Rated 5 out of 5 stars.</span></p>
+          <p class="mt-3 text-sm">"The staff made my daughter feel so comfortable during her first visit. We'll definitely be back."</p>
+          <footer class="mt-4 text-sm font-600">— Jessica M.</footer>
+        </blockquote>
+        <blockquote class="card reveal">
+          <p class="text-accent"><span aria-hidden="true">★★★★★</span><span class="sr-only">Rated 5 out of 5 stars.</span></p>
+          <p class="mt-3 text-sm">"Easy to book online and barely any wait time. Dr. Carter explained everything clearly."</p>
+          <footer class="mt-4 text-sm font-600">— Robert T.</footer>
+        </blockquote>
+        <blockquote class="card reveal">
+          <p class="text-accent"><span aria-hidden="true">★★★★★</span><span class="sr-only">Rated 5 out of 5 stars.</span></p>
+          <p class="mt-3 text-sm">"Finally a dentist my whole family actually likes going to."</p>
+          <footer class="mt-4 text-sm font-600">— Amanda L.</footer>
+        </blockquote>
+      </div>
+      <div class="mt-10 text-center reveal">
+        <a href="testimonials.html" class="btn-outline">Read More Reviews</a>
+      </div>
+    </section>
+
+    <!-- ============ INSURANCE ============ -->
+    <section id="insurance" class="bg-gray-soft py-16 lg:py-24 scroll-mt-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="font-heading font-600 text-3xl lg:text-4xl text-gray-900 reveal">We Accept Most Major Insurance Plans</h2>
+        <p class="mt-4 max-w-2xl mx-auto reveal">Not sure if you're covered? Our team is happy to help you understand your benefits before your visit.</p>
+        <div class="mt-10 flex flex-wrap justify-center gap-4 reveal">
+          <span class="insurance-badge">Delta Dental</span>
+          <span class="insurance-badge">Cigna</span>
+          <span class="insurance-badge">Aetna</span>
+          <span class="insurance-badge">MetLife</span>
+          <span class="insurance-badge">Guardian</span>
+          <span class="insurance-badge">Self-Pay Welcome</span>
+        </div>
+        <div class="mt-10 reveal">
+          <a href="insurance.html" class="btn-cta">Check Your Coverage</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section id="faq" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 scroll-mt-20">
+      <h2 class="font-heading font-600 text-3xl lg:text-4xl text-gray-900 text-center reveal">Common Questions</h2>
+      <div class="mt-10 space-y-4">
+        <details class="faq-item reveal">
+          <summary>Do you accept my insurance?</summary>
+          <p>We accept most major dental insurance plans. Contact us and we'll help verify your coverage before your visit.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>Do you see children?</summary>
+          <p>Yes! We welcome patients of all ages, including young children, in a friendly, low-stress environment.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>What if I have a dental emergency?</summary>
+          <p>Call our emergency line at (310) 555-0199 and our team will help you as quickly as possible.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>How do I book an appointment?</summary>
+          <p>You can book online anytime using our appointment form below, or call our office directly.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>What should I bring to my first visit?</summary>
+          <p>Please bring a photo ID and your insurance card, if applicable.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ============ APPOINTMENT FORM ============ -->
+    <section id="appointment-form" class="bg-primary-light py-16 lg:py-24 scroll-mt-20">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center reveal">
+          <h2 class="font-heading font-600 text-3xl lg:text-4xl text-gray-900">Ready to Book Your Visit?</h2>
+          <p class="mt-4">Tell us a bit about what you need, and our team will confirm your appointment shortly.</p>
+        </div>
+
+        <form id="booking-form" class="mt-10 bg-white rounded-2xl shadow-md p-6 sm:p-10 grid sm:grid-cols-2 gap-6 reveal" novalidate>
+          <div class="sm:col-span-1">
+            <label for="name" class="form-label">Full Name</label>
+            <input type="text" id="name" name="name" required class="form-input" autocomplete="name" />
+          </div>
+          <div class="sm:col-span-1">
+            <label for="phone" class="form-label">Phone Number</label>
+            <input type="tel" id="phone" name="phone" required class="form-input" autocomplete="tel" />
+          </div>
+          <div class="sm:col-span-1">
+            <label for="email" class="form-label">Email Address</label>
+            <input type="email" id="email" name="email" required class="form-input" autocomplete="email" />
+          </div>
+          <div class="sm:col-span-1">
+            <label for="preferred-date" class="form-label">Preferred Date</label>
+            <input type="date" id="preferred-date" name="preferred-date" class="form-input" />
+          </div>
+          <div class="sm:col-span-2">
+            <label for="reason" class="form-label">Reason for Visit</label>
+            <textarea id="reason" name="reason" rows="3" class="form-input"></textarea>
+          </div>
+          <div class="sm:col-span-2">
+            <button type="submit" class="btn-cta w-full sm:w-auto">Request an Appointment</button>
+          </div>
+          <p id="form-success" class="sm:col-span-2 hidden text-primary-dark font-600" role="status">
+            Thank you! Your request has been received — our team will contact you shortly to confirm.
+          </p>
+        </form>
+
+        <p class="mt-6 text-center text-sm reveal">
+          For dental emergencies, please call <a href="tel:+13105550199" class="font-600 text-accent-dark">(310) 555-0199</a> directly.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="bg-gray-900 text-gray-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div>
+        <p class="font-heading font-700 text-white text-lg">SmileCraft Dental</p>
+        <p class="mt-3 text-sm">123 Ocean Breeze Ave<br />Santa Monica, CA 90401</p>
+      </div>
+      <div>
+        <p class="font-heading font-600 text-white">Hours</p>
+        <ul class="mt-3 text-sm space-y-1">
+          <li>Mon–Fri: 8:00 AM – 6:00 PM</li>
+          <li>Sat: 9:00 AM – 2:00 PM</li>
+          <li>Sun: Closed</li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-heading font-600 text-white">Contact</p>
+        <ul class="mt-3 text-sm space-y-1">
+          <li><a href="tel:+13105550192" class="hover:text-white">(310) 555-0192</a></li>
+          <li>Emergency: <a href="tel:+13105550199" class="hover:text-white">(310) 555-0199</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-heading font-600 text-white">Find Us</p>
+        <div class="mt-3 rounded-xl overflow-hidden">
+          <iframe
+            title="SmileCraft Dental location map"
+            src="https://www.google.com/maps?q=123+Ocean+Breeze+Ave,+Santa+Monica,+CA+90401&output=embed"
+            width="100%" height="150" style="border:0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-gray-800 py-6 text-center text-xs text-gray-500">
+      © 2026 SmileCraft Dental. All rights reserved. (Portfolio demo — fictional business)
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
